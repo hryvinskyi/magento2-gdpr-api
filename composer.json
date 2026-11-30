@@ -1,0 +1,25 @@
+{
+    "name": "hryvinskyi/magento2-gdpr-api",
+    "description": "Published contracts of the data-subject rights (GDPR) suite: the request, subject and journal data types, the services that export, erase and anonymise a shopper's personal data, and the extension points other modules contribute entities, field anonymisers, export formats, guest ownership checks and inactivity sources to.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ],
+    "require": {
+        "php": "~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Hryvinskyi\\GdprApi\\": ""
+        }
+    }
+}
